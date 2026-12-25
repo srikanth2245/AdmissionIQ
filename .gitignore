@@ -1,0 +1,8 @@
+*.csv
+!reports/comparison.csv
+!reports/segments.csv
+*.pkl
+*.joblib
+.env
+.ipynb_checkpoints/
+.venv/
